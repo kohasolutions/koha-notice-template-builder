@@ -2,7 +2,7 @@
   "source": "https://github.com/kohasolutions/koha-notice-templates",
   "version": "1.0.0",
   "provisional": false,
-  "commit": "829a7fe4fc67ce21e6fde7982fa28fd74affad3a",
+  "commit": "61e7be8a48ae242ee43995b502a3460f778a43e8",
   "bundle_sha256": "e5b70bec1532984c198fe2ec2013b6b6f31cd53d5fe889a64827ea0db03598c4",
-  "vendored_sha256": "3e212e2900a7ca95944d51dbb34445d2f6245363107cde9ce21838a3dd62b04e"
+  "vendored_sha256": "99876b35da51076569151a1949afc394fef6858e98553cb64c013bb7e06a070e"
 }

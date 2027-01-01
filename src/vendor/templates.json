@@ -1,7 +1,7 @@
 {
  "licence": "GPL-3.0-or-later",
  "source": "https://github.com/kohasolutions/koha-notice-templates",
- "commit": "829a7fe4fc67ce21e6fde7982fa28fd74affad3a",
+ "commit": "61e7be8a48ae242ee43995b502a3460f778a43e8",
  "koha": "26.05.02.002",
  "notices": [
   {
